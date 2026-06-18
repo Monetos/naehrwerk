@@ -1,0 +1,21 @@
+{
+  "name": "Nährwerk",
+  "short_name": "Nährwerk",
+  "description": "Persönliches Ernährungs- und Nährwert-Tracking mit Foto-Analyse, Barcode, Gewicht und Statistik.",
+  "lang": "de",
+  "dir": "ltr",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "background_color": "#f3ede2",
+  "theme_color": "#2f7d54",
+  "categories": ["health", "lifestyle", "food"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

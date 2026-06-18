@@ -1,0 +1,15 @@
+{
+  "name": "naehrwerk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nährwerk – persönliche PWA für Ernährungs- und Nährwert-Tracking",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node test/run.mjs",
+    "test:install": "npm i -D playwright && npx playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.0"
+  }
+}
